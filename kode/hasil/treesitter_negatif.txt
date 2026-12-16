@@ -1,0 +1,85 @@
+$ tree-sitter parse -p tree-sitter-penamaan --cst contoh/negatif.java
+0:0   - 17:0    •program
+0:0   - 5:1       •kelas
+0:0   - 0:5          "class"
+0:6   - 0:12         nama_kelas
+0:6   - 0:12           pascal_case `Produk`
+0:13  - 0:14        "{"
+1:4   - 1:13        atribut
+1:4   - 1:7           tipe `int`
+1:8   - 1:12          nama_atribut
+1:8   - 1:12            camel_case `stok`
+1:12  - 1:13          ";"
+2:4   - 2:21        •atribut
+2:4   - 2:7           tipe `int`
+2:8   - 2:13          nama_atribut
+2:8   - 2:13            camel_case `harga`
+2:13  - 2:20          •ERROR
+2:13  - 2:20            •ERROR `_satuan`
+2:20  - 2:21           ";"
+3:4   - 3:26        •method
+3:4   - 3:8            tipe `void`
+3:9   - 3:15           nama_method
+3:9   - 3:15             camel_case `tambah`
+3:15  - 3:20          •ERROR
+3:15  - 3:16            •ERROR `$`
+3:16  - 3:20             pascal_case `Stok`
+3:20  - 3:21           "("
+3:21  - 3:22           ")"
+3:23  - 3:24           "{"
+3:25  - 3:26           "}"
+4:4   - 4:22        •ERROR
+4:4   - 4:10           tipe `String`
+4:11  - 4:21           pascal_case `NamaProduk`
+4:21  - 4:22           ";"
+5:0   - 5:1          "}"
+7:0   - 10:1      •kelas
+7:0   - 7:5          "class"
+7:6   - 7:11        •ERROR
+7:6   - 7:10           nama_kelas
+7:6   - 7:10             pascal_case `Data`
+7:10  - 7:11          •ERROR `_`
+7:11  - 7:20        nama_kelas
+7:11  - 7:20          pascal_case `Pelanggan`
+7:21  - 7:22        "{"
+8:4   - 8:19        •atribut
+8:4   - 8:10          tipe `String`
+8:11  - 8:13          nama_atribut
+8:11  - 8:13            camel_case `no`
+8:13  - 8:18          •ERROR
+8:13  - 8:18            •ERROR `.telp`
+8:18  - 8:19           ";"
+9:4   - 9:26        •ERROR
+9:4   - 9:8            tipe `void`
+9:9   - 9:20           pascal_case `HitungTotal`
+9:20  - 9:21           "("
+9:21  - 9:22           ")"
+9:23  - 9:24           "{"
+9:25  - 9:26           "}"
+10:0  - 10:1         "}"
+12:0  - 12:21     •kelas
+12:0  - 12:5         "class"
+12:6  - 12:11       •ERROR
+12:6  - 12:10          nama_kelas
+12:6  - 12:10            pascal_case `Toko`
+12:10 - 12:11         •ERROR `-`
+12:11 - 12:17       nama_kelas
+12:11 - 12:17         pascal_case `Online`
+12:18 - 12:19       "{"
+12:20 - 12:21       "}"
+14:0  - 14:16     •ERROR
+14:0  - 14:5        "class"
+14:6  - 14:12       •ERROR `produk`
+14:13 - 14:14       "{"
+14:15 - 14:16       "}"
+16:0  - 16:20     •kelas
+16:0  - 16:5        "class"
+16:6  - 16:9        •ERROR
+16:6  - 16:9          •ERROR `2nd`
+16:9  - 16:16        nama_kelas
+16:9  - 16:16          pascal_case `Pesanan`
+16:17 - 16:18       "{"
+16:19 - 16:20       "}"
+contoh/negatif.java     Parse:    0.23 ms         1062 bytes/ms (ERROR [2, 13] - [2, 20])
+$ echo $?
+1

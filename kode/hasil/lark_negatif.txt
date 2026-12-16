@@ -1,0 +1,17 @@
+$ python periksa.py contoh/negatif.java
+contoh/negatif.java
+baris  jenis      nama             hasil
+1      class      Produk           OK
+2      atribut    stok             OK
+3      atribut    harga_satuan     SALAH: harus camel_case, karakter ke-6 '_'
+4      method     tambah$Stok      SALAH: harus camel_case, karakter ke-7 '$'
+5      atribut    NamaProduk       SALAH: harus camel_case, karakter ke-1 'N'
+8      class      Data_Pelanggan   SALAH: harus pascal_case, karakter ke-5 '_'
+9      atribut    no.telp          SALAH: harus camel_case, karakter ke-3 '.'
+10     method     HitungTotal      SALAH: harus camel_case, karakter ke-1 'H'
+13     class      Toko-Online      SALAH: harus pascal_case, karakter ke-5 '-'
+15     class      produk           SALAH: harus pascal_case, karakter ke-1 'p'
+17     class      2ndPesanan       SALAH: harus pascal_case, karakter ke-1 '2'
+11 nama diperiksa, 9 melanggar
+$ echo $?
+1

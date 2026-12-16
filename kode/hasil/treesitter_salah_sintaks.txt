@@ -1,0 +1,19 @@
+$ tree-sitter parse -p tree-sitter-penamaan --cst contoh/salah_sintaks.java
+0:0  - 3:0    •program
+0:0  - 2:1      •kelas
+0:0  - 0:5         "class"
+0:6  - 0:10       •ERROR
+0:6  - 0:10          nama_kelas
+0:6  - 0:10            pascal_case `Data`
+0:11 - 0:20       nama_kelas
+0:11 - 0:20         pascal_case `Pelanggan`
+0:21 - 0:22       "{"
+1:4  - 1:16       atribut
+1:4  - 1:10         tipe `String`
+1:11 - 1:15         nama_atribut
+1:11 - 1:15           camel_case `nama`
+1:15 - 1:16         ";"
+2:0  - 2:1        "}"
+contoh/salah_sintaks.java       Parse:    0.10 ms          435 bytes/ms (ERROR [0, 6] - [0, 10])
+$ echo $?
+1

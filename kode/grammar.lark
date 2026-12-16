@@ -1,0 +1,26 @@
+// DSL pemeriksa penamaan Java: class, atribut, method
+
+// 1. struktur deklarasi
+program: kelas+
+kelas: "class" nama_kelas "{" (atribut | method)* "}"
+atribut: TIPE nama_atribut ";"
+method: TIPE nama_method "(" ")" "{" "}"
+
+// 2. posisi nama (gayanya diperiksa interpreter)
+nama_kelas: NAMA
+nama_atribut: NAMA
+nama_method: NAMA
+
+// 3. gaya penamaan
+pascal_case: BESAR (BESAR | KECIL | ANGKA)*
+camel_case: KECIL (BESAR | KECIL | ANGKA)*
+
+// 4. token
+TIPE: /[A-Za-z][A-Za-z0-9]*/
+NAMA: /[^\s{}();]+/
+BESAR: "A".."Z"
+KECIL: "a".."z"
+ANGKA: "0".."9"
+
+%import common.WS
+%ignore WS

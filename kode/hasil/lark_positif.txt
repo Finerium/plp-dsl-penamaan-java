@@ -1,0 +1,15 @@
+$ python periksa.py contoh/positif.java
+contoh/positif.java
+baris  jenis      nama             hasil
+1      class      Produk           OK
+2      atribut    namaProduk       OK
+3      atribut    stok             OK
+4      method     tambahStok       OK
+5      method     hitungHarga      OK
+8      class      Laporan2026      OK
+9      atribut    jumlahPesanan    OK
+10     atribut    kodeToko1        OK
+11     method     cetakRingkasan   OK
+9 nama diperiksa, 0 melanggar
+$ echo $?
+0

@@ -1,0 +1,16 @@
+{
+  "grammars": [
+    {
+      "name": "penamaan_java",
+      "camelcase": "PenamaanJava",
+      "scope": "source.penamaan_java",
+      "path": ".",
+      "file-types": ["java"]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "DSL pemeriksa penamaan class, atribut, dan method Java"
+  }
+}

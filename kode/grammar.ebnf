@@ -1,0 +1,27 @@
+(* Grammar EBNF DSL pemeriksa penamaan Java: class, atribut, method *)
+
+(* 1. struktur deklarasi *)
+program      = kelas , { kelas } ;
+kelas        = "class" , nama_kelas , "{" , { atribut | method } , "}" ;
+atribut      = tipe , nama_atribut , ";" ;
+method       = tipe , nama_method , "(" , ")" , "{" , "}" ;
+
+(* 2. posisi nama dan gaya yang wajib dipakai *)
+nama_kelas   = pascal_case ;
+nama_atribut = camel_case ;
+nama_method  = camel_case ;
+
+(* 3. gaya penamaan *)
+pascal_case  = huruf_besar , { huruf_besar | huruf_kecil | angka } ;
+camel_case   = huruf_kecil , { huruf_besar | huruf_kecil | angka } ;
+
+(* 4. token *)
+tipe         = huruf , { huruf | angka } ;
+huruf        = huruf_besar | huruf_kecil ;
+huruf_besar  = "A" | "B" | "C" | ... | "Z" ;
+huruf_kecil  = "a" | "b" | "c" | ... | "z" ;
+angka        = "0" | "1" | "2" | ... | "9" ;
+
+(* spasi, tab, dan baris baru boleh ada di antara token, tetapi tidak di
+   dalam token. tipe dan nama sesudahnya wajib dipisah spasi, karena
+   intstok dibaca sebagai satu tipe, bukan int dan stok *)

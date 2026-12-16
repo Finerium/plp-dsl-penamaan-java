@@ -1,0 +1,7 @@
+$ python periksa.py contoh/salah_sintaks.java
+contoh/salah_sintaks.java: tidak sesuai grammar di baris 1 kolom 12
+class Data Pelanggan {
+           ^
+nama tidak diperiksa
+$ echo $?
+2

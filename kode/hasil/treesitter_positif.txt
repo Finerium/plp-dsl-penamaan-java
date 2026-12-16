@@ -1,0 +1,60 @@
+$ tree-sitter parse -p tree-sitter-penamaan --cst contoh/positif.java
+0:0   - 12:0    program
+0:0   - 5:1       kelas
+0:0   - 0:5         "class"
+0:6   - 0:12        nama_kelas
+0:6   - 0:12          pascal_case `Produk`
+0:13  - 0:14        "{"
+1:4   - 1:22        atribut
+1:4   - 1:10          tipe `String`
+1:11  - 1:21          nama_atribut
+1:11  - 1:21            camel_case `namaProduk`
+1:21  - 1:22          ";"
+2:4   - 2:13        atribut
+2:4   - 2:7           tipe `int`
+2:8   - 2:12          nama_atribut
+2:8   - 2:12            camel_case `stok`
+2:12  - 2:13          ";"
+3:4   - 3:25        method
+3:4   - 3:8           tipe `void`
+3:9   - 3:19          nama_method
+3:9   - 3:19            camel_case `tambahStok`
+3:19  - 3:20          "("
+3:20  - 3:21          ")"
+3:22  - 3:23          "{"
+3:24  - 3:25          "}"
+4:4   - 4:28        method
+4:4   - 4:10          tipe `double`
+4:11  - 4:22          nama_method
+4:11  - 4:22            camel_case `hitungHarga`
+4:22  - 4:23          "("
+4:23  - 4:24          ")"
+4:25  - 4:26          "{"
+4:27  - 4:28          "}"
+5:0   - 5:1         "}"
+7:0   - 11:1      kelas
+7:0   - 7:5         "class"
+7:6   - 7:17        nama_kelas
+7:6   - 7:17          pascal_case `Laporan2026`
+7:18  - 7:19        "{"
+8:4   - 8:22        atribut
+8:4   - 8:7           tipe `int`
+8:8   - 8:21          nama_atribut
+8:8   - 8:21            camel_case `jumlahPesanan`
+8:21  - 8:22          ";"
+9:4   - 9:21        atribut
+9:4   - 9:10          tipe `String`
+9:11  - 9:20          nama_atribut
+9:11  - 9:20            camel_case `kodeToko1`
+9:20  - 9:21          ";"
+10:4  - 10:29       method
+10:4  - 10:8          tipe `void`
+10:9  - 10:23         nama_method
+10:9  - 10:23           camel_case `cetakRingkasan`
+10:23 - 10:24         "("
+10:24 - 10:25         ")"
+10:26 - 10:27         "{"
+10:28 - 10:29         "}"
+11:0  - 11:1        "}"
+$ echo $?
+0
